@@ -1,0 +1,10 @@
+
+
+```gitignore
+__pycache__/
+*.py[cod]
+*.egg-info/
+.vscode/
+datos.json
+prueba_*.json
+respaldo_*.json
